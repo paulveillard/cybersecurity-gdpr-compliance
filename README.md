@@ -100,6 +100,7 @@
 * [Cybersecurity Architecture](https://github.com/paulveillard/cybersecurity-architecture)
 * [Awesome: Privacy](https://github.com/pluja/awesome-privacy#readme) - List of free, open source and privacy respecting services and alternatives to privative services.
 * [Developers Guide to HIPAA Compliance](https://github.com/truevault/hipaa-compliance-developers-guide)
+* [Awesome Corporate Standards](https://github.com/openapi/awesome-corporate-standards) - Curated, multilingual reference list of international standards and frameworks for organizations, including GDPR, ISO 27701, and ISO 27001 privacy and security compliance references, each linked to its official issuing body.
 
 **[`^        back to top        ^`](#)**
 
