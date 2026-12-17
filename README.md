@@ -101,6 +101,7 @@
 * [Cybersecurity Architecture](https://github.com/paulveillard/cybersecurity-architecture)
 * [Awesome: Privacy](https://github.com/pluja/awesome-privacy#readme) - List of free, open source and privacy respecting services and alternatives to privative services.
 * [Developers Guide to HIPAA Compliance](https://github.com/truevault/hipaa-compliance-developers-guide)
+* [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics) - Web and product analytics that work without cookies or run on your own server, with the SDKs and tools around them.
 
 **[`^        back to top        ^`](#)**
 
