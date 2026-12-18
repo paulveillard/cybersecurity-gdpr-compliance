@@ -64,6 +64,7 @@
 * [Data protection around the world](https://www.cnil.fr/en/data-protection-around-the-world) - (CNIL) Map of the level of data protection in each country. 
 * [Data Protection Laws of the world](https://www.dlapiperdataprotection.com/) - (DLA Piper) Compare data protection laws around the world.
 * [PolicyForge](https://policyforge.autonomous-claude.com) - Free privacy policy generator with built-in GDPR compliance checker. Scans websites for 10 privacy compliance criteria and generates compliant policies.
+* [EU Data Act Portability MCP](https://github.com/xiaomo945/eu-data-act-portability-mcp) - Open-source MIT Node.js stdio MCP server checking EU Data Act & GDPR Art. 20 data portability readiness (zero switching fees, OpenAPI bulk pagination, open JSON/CSV/Parquet formats, self-describing schemas, UTF-8/UTC timestamps, and foreign-key integrity).
 
 ## Data Protection Authorities
 * [European Data Protection Board](https://edpb.europa.eu/) - EDPB.
